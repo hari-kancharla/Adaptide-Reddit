@@ -1,0 +1,119 @@
+/* ADAPTIDE inline cover. Flat ink-and-bone palette - no gradients, no
+   glassmorphism, no external fonts or images. Sized to fit narrow mobile
+   feed widths and read as a game cover rather than a landing page. */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: #101217;
+  color: #f2eee6;
+  font-family: 'Trebuchet MS', 'Segoe UI', system-ui, -apple-system, Helvetica,
+    Arial, sans-serif;
+}
+
+.cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 26px 20px;
+  border: 1px solid #2a323d;
+}
+
+.emblem {
+  line-height: 0;
+  margin-bottom: 2px;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  color: #f2eee6;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #a6adb7;
+  max-width: 320px;
+}
+
+.adaptation {
+  margin-top: 8px;
+  padding: 14px 18px;
+  width: 100%;
+  max-width: 340px;
+  background-color: #191e26;
+  border: 1px solid #2a323d;
+  border-left: 3px solid #d65a4a;
+}
+
+.adapt-kicker {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #a6adb7;
+  margin-bottom: 6px;
+}
+
+.adapt-name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e4ddcf;
+  margin-bottom: 8px;
+}
+
+.adapt-desc {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #f2eee6;
+}
+
+.enter {
+  margin-top: 14px;
+  width: 100%;
+  max-width: 340px;
+  padding: 15px 20px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #101217;
+  background-color: #65c4b4;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.enter:hover {
+  background-color: #7ad2c3;
+}
+
+.enter:active {
+  background-color: #57b0a1;
+}
+
+.enter:disabled,
+.enter.is-pending {
+  background-color: #3a5752;
+  color: #a6adb7;
+  cursor: default;
+}
+
+.enter-error {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #d65a4a;
+}
+
+.enter-error[hidden] {
+  display: none;
+}

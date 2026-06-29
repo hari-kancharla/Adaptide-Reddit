@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" type="text/css" href="splash.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, width=device-width, viewport-fit=cover"
+    />
+    <title>ADAPTIDE</title>
+  </head>
+  <body>
+    <main class="cover">
+      <div class="emblem" aria-hidden="true">
+        <svg viewBox="0 0 160 160" width="120" height="120" role="img">
+          <!-- exposed core -->
+          <circle cx="80" cy="80" r="20" fill="#F0B85A" opacity="0.9" />
+          <!-- dark organism body -->
+          <circle cx="80" cy="80" r="44" fill="#07090C" />
+          <!-- segmented bone plates -->
+          <g fill="#E4DDCF">
+            <rect x="74" y="20" width="12" height="18" rx="2" />
+            <rect x="74" y="122" width="12" height="18" rx="2" />
+            <rect x="20" y="74" width="18" height="12" rx="2" transform="rotate(0 29 80)" />
+            <rect x="122" y="74" width="18" height="12" rx="2" />
+            <rect x="38" y="38" width="14" height="14" rx="2" transform="rotate(45 45 45)" />
+            <rect x="108" y="38" width="14" height="14" rx="2" transform="rotate(45 115 45)" />
+            <rect x="38" y="108" width="14" height="14" rx="2" transform="rotate(45 45 115)" />
+            <rect x="108" y="108" width="14" height="14" rx="2" transform="rotate(45 115 115)" />
+          </g>
+          <!-- frontal carapace shield -->
+          <path
+            d="M44 96 A40 40 0 0 0 116 96 L108 112 A30 30 0 0 1 52 112 Z"
+            fill="#E4DDCF"
+            stroke="#D65A4A"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+
+      <h1 class="title">ADAPTIDE</h1>
+      <p class="tagline">Fight today. Tomorrow it adapts to all of us.</p>
+
+      <section class="adaptation">
+        <p class="adapt-kicker">TODAY'S ADAPTATION</p>
+        <p class="adapt-name">MIRROR CARAPACE</p>
+        <p class="adapt-desc">
+          Frontal shots are blocked. Force the armor open and strike the
+          exposed core.
+        </p>
+      </section>
+
+      <button id="enter-button" class="enter" type="button">
+        ENTER THE ARENA
+      </button>
+      <p id="enter-error" class="enter-error" role="alert" hidden></p>
+    </main>
+    <script type="module" src="splash.ts" defer></script>
+  </body>
+</html>
